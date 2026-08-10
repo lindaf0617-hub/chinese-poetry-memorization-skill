@@ -30,7 +30,9 @@
 
 ![国风水彩意境图](docs/images/guofeng-watercolor.png)
 
-## 使用
+## 安装与使用
+
+### Codex
 
 将 `build-chinese-poetry-memorization-site` 复制到 Codex Skills 目录：
 
@@ -41,6 +43,22 @@
 ```text
 Use $build-chinese-poetry-memorization-site to build a Chinese poetry memorization website.
 ```
+
+### Claude Code
+
+将 `build-chinese-poetry-memorization-site` 复制到 Claude Code 的个人 Skills 目录：
+
+```text
+~/.claude/skills/build-chinese-poetry-memorization-site
+```
+
+在 Claude Code 中直接调用：
+
+```text
+/build-chinese-poetry-memorization-site
+```
+
+也可以直接用自然语言描述要制作或修改的古诗文背诵网站，Claude Code 会在相关任务中自动发现这个 Skill。
 
 ## 许可
 
