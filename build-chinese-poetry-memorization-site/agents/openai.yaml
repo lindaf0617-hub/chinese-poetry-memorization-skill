@@ -1,0 +1,4 @@
+interface:
+  display_name: "古诗文背诵网站生成器"
+  short_description: "按教材生成并维护带意境图、句意解析和背诵训练的语文网站"
+  default_prompt: "Use $build-chinese-poetry-memorization-site to build or revise a textbook-aligned Chinese memorization website with per-block imagery and progress-safe lesson replacement."
